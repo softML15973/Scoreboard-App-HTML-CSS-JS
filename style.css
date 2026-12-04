@@ -1,0 +1,34 @@
+@font-face {
+    font-family: "Seven Segement Display";
+    src: url(fonts/static/dseg7-classic-latin-400-normal.woff2);
+}
+body{
+    margin: 0;
+    background-color: #182042;
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+}
+h1{
+    color: white;
+    text-align: center;
+}
+h2{
+    border-radius: 5px;
+    font-family: "Seven Segement Display", sans-serif;
+    font-size: xx-large;
+    color: red;
+    background-color: black;
+    border: 2px solid black;
+    padding: 20px;
+    text-align: center;
+}
+button{
+    font-family: "Seven Segement Display", sans-serif;
+    border: 1px solid #7787A7;
+    color: #7787A7;
+    background: none;
+    padding: 10px;
+    border-radius: 10px;
+}
